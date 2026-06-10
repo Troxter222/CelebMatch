@@ -129,6 +129,3 @@ Input: `3×128×128` tensor with ImageNet normalization.
 - `random_state=42` is fixed in `dataset.py` for reproducibility.
 - `opencv-python` and `matplotlib` are listed in `requirements.txt` but are not used in the current code.
 
-## License
-
-Add a license before publishing the repository.
