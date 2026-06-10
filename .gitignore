@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data & Weights
+data/
+*.pth
+*.pt
+
+# IDEs
+.vscode/
+.idea/
